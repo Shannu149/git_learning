@@ -1,0 +1,1 @@
+print("namah shivaya")
